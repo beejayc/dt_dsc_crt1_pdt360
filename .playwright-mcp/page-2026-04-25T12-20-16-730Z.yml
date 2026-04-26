@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Product 360" [ref=e3] [cursor=pointer]:
+      - /url: /dashboard
+      - generic [ref=e4]: "360"
+      - generic [ref=e5]: Product 360
+    - generic [ref=e6]: ·
+    - generic [ref=e7]: Full Spectrum PM CoPilot
+  - main [ref=e8]:
+    - generic [ref=e9]: Loading run…
+  - button "Open Next.js Dev Tools" [ref=e15] [cursor=pointer]:
+    - img [ref=e16]
+  - alert [ref=e19]

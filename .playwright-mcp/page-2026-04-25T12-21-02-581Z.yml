@@ -1,0 +1,172 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Product 360" [ref=e3] [cursor=pointer]:
+      - /url: /dashboard
+      - generic [ref=e4]: "360"
+      - generic [ref=e5]: Product 360
+    - generic [ref=e6]: ·
+    - generic [ref=e7]: Full Spectrum PM CoPilot
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - navigation [ref=e20]:
+        - paragraph [ref=e21]: Pipeline
+        - link "Intake" [ref=e24] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/1
+          - generic [ref=e25]:
+            - img [ref=e26]
+            - generic [ref=e29]: Intake
+        - link "PRD Review" [ref=e32] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/2
+          - generic [ref=e33]:
+            - img [ref=e34]
+            - generic [ref=e37]: PRD Review
+        - link "Market Research" [ref=e40] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/3
+          - generic [ref=e41]:
+            - img [ref=e42]
+            - generic [ref=e45]: Market Research
+        - link "Research Approved" [ref=e48] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/3/review
+          - generic [ref=e49]:
+            - img [ref=e50]
+            - generic [ref=e53]: Research Approved
+        - link "Synthesis" [ref=e56] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/4
+          - generic [ref=e57]:
+            - img [ref=e58]
+            - generic [ref=e61]: Synthesis
+        - link "Output Decks" [ref=e63] [cursor=pointer]:
+          - /url: /run/plantdashboard/stage/5
+          - generic [ref=e67]: Output Decks
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - text: Stage 5
+            - heading "Output Decks" [level=1] [ref=e72]
+            - paragraph [ref=e73]: AI-generated Exec, Eng, and Investor decks from your approved synthesis. Edit inline, export, or finish the run.
+          - generic [ref=e74]:
+            - button "Export to Stage5/" [ref=e75] [cursor=pointer]:
+              - img [ref=e76]
+              - text: Export to Stage5/
+            - button "Finish Run ✓" [ref=e79] [cursor=pointer]
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - img [ref=e82]
+            - heading "Files in Stage 5" [level=2] [ref=e85]
+            - generic [ref=e86]: 1 file from docs folder
+          - generic [ref=e89]:
+            - img [ref=e90]
+            - generic [ref=e93]:
+              - paragraph [ref=e94]: PlantDashboard_ExecutivePitch.pdf
+              - paragraph [ref=e95]: PDF · 9.8 MB
+            - generic [ref=e96]:
+              - button "Preview" [ref=e97] [cursor=pointer]:
+                - img [ref=e98]
+                - text: Preview
+              - link "Open" [ref=e100] [cursor=pointer]:
+                - /url: /api/products/plantdashboard/docs/file?path=Stage5%2FPlantDashboard_ExecutivePitch.pdf
+                - img [ref=e101]
+                - text: Open
+              - link "Download" [ref=e105] [cursor=pointer]:
+                - /url: /api/products/plantdashboard/docs/file?path=Stage5%2FPlantDashboard_ExecutivePitch.pdf
+                - img [ref=e106]
+                - text: Download
+        - generic [ref=e109]:
+          - img [ref=e110]
+          - heading "Generated Decks" [level=2] [ref=e112]
+        - generic [ref=e113]:
+          - button "Exec / Board" [ref=e114] [cursor=pointer]
+          - button "Eng / Tech" [active] [ref=e115] [cursor=pointer]
+          - button "Investor Pitch" [ref=e116] [cursor=pointer]
+          - button "Regenerate" [ref=e118] [cursor=pointer]:
+            - img [ref=e119]
+            - text: Regenerate
+        - generic [ref=e121]:
+          - paragraph [ref=e122]: Architecture and technical deep-dive · 7 slides
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - generic [ref=e229]:
+                - generic [ref=e230]: 1 / 7
+                - generic [ref=e231]: ·
+                - generic [ref=e232]: title
+              - button "Edit" [ref=e233] [cursor=pointer]:
+                - img [ref=e234]
+                - text: Edit
+            - generic [ref=e237]:
+              - heading "PlantDashboard — Technical Overview" [level=3] [ref=e238]
+              - generic [ref=e239]: "Agentic AI architecture for manufacturing intelligence. Product Vision & Strategic Roadmap: Plant Dashboard 360 Agentic AI **Prepared by:** Product Strategy & Management **Date:** April 24, 2026 **Su"
+          - generic [ref=e240]:
+            - generic [ref=e241]:
+              - generic [ref=e242]:
+                - generic [ref=e243]: 2 / 7
+                - generic [ref=e244]: ·
+                - generic [ref=e245]: content
+              - button "Edit" [ref=e246] [cursor=pointer]:
+                - img [ref=e247]
+                - text: Edit
+            - generic [ref=e250]:
+              - heading "Architecture Overview" [level=3] [ref=e251]
+              - generic [ref=e252]: "Sense Layer (IoT/SAP/ERP) → Semantic Layer (governed metric catalog) → Agent Orchestrator → Action Bridge Stack: Azure OpenAI · Power BI · SAP BTP · Next.js 16 · SQLite (MVP) · better-sqlite3"
+          - generic [ref=e253]:
+            - generic [ref=e254]:
+              - generic [ref=e255]:
+                - generic [ref=e256]: 3 / 7
+                - generic [ref=e257]: ·
+                - generic [ref=e258]: bullets
+              - button "Edit" [ref=e259] [cursor=pointer]:
+                - img [ref=e260]
+                - text: Edit
+            - generic [ref=e263]:
+              - heading "Core Agent Capabilities" [level=3] [ref=e264]
+              - generic [ref=e265]: "• Anomaly Detection Agent: statistical deviation scan across inventory segments • Root Cause Agent: multi-system lookup, cross-references SAP authorization boundaries • Narrative Agent: LLM converts chart data → 3–5 sentence executive briefings • Push Micro-Agent: role-based Slack/Teams notifications, respects SAP auth scopes"
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - generic [ref=e269]: 4 / 7
+                - generic [ref=e270]: ·
+                - generic [ref=e271]: content
+              - button "Edit" [ref=e272] [cursor=pointer]:
+                - img [ref=e273]
+                - text: Edit
+            - generic [ref=e276]:
+              - heading "Data Pipeline & Integration" [level=3] [ref=e277]
+              - generic [ref=e278]: "Source systems: SAP ERP (10M+ daily records), Azure Data Lake, Plant SCADA feeds Pipeline: SAP → Azure Data Factory → Unity Catalog → Semantic Layer → Agent Graph Semantic layer enforces: OEE definitions, Days-on-Hand calc, budget logic — identical across all plants"
+          - generic [ref=e279]:
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]: 5 / 7
+                - generic [ref=e283]: ·
+                - generic [ref=e284]: content
+              - button "Edit" [ref=e285] [cursor=pointer]:
+                - img [ref=e286]
+                - text: Edit
+            - generic [ref=e289]:
+              - heading "Agent Infrastructure" [level=3] [ref=e290]
+              - generic [ref=e291]: "Pattern: Sense → Reason → Act (within guardrails) → Human Oversight Orchestration: Multi-step agent graphs (non-blocking, stateful, long-running) Memory: Per-product SQLite context + shared semantic catalog Guardrails: Agents cannot interface directly with PLC/control systems — read-only on OT layer Hallucination mitigation: Self-validation against semantic layer before surfacing insight"
+          - generic [ref=e292]:
+            - generic [ref=e293]:
+              - generic [ref=e294]:
+                - generic [ref=e295]: 6 / 7
+                - generic [ref=e296]: ·
+                - generic [ref=e297]: bullets
+              - button "Edit" [ref=e298] [cursor=pointer]:
+                - img [ref=e299]
+                - text: Edit
+            - generic [ref=e302]:
+              - heading "Security & Compliance" [level=3] [ref=e303]
+              - generic [ref=e304]: "• Azure OpenAI — data stays within Schaeffler tenant • SAP authorization boundaries enforced at semantic layer • EU Data Act (Sept 2025) compliant — no cross-border data transfer • Trust UI: every AI claim exposes source SQL + confidence score for audit • Path traversal guards on all file system operations"
+          - generic [ref=e305]:
+            - generic [ref=e306]:
+              - generic [ref=e307]:
+                - generic [ref=e308]: 7 / 7
+                - generic [ref=e309]: ·
+                - generic [ref=e310]: content
+              - button "Edit" [ref=e311] [cursor=pointer]:
+                - img [ref=e312]
+                - text: Edit
+            - generic [ref=e315]:
+              - heading "Development Roadmap" [level=3] [ref=e316]
+              - generic [ref=e317]: "Phase 1 (0–6 mo): MVP — anomaly agents, push briefings, NL interface on Power BI Phase 2 (6–12 mo): Multi-agent coordination, semantic reasoning layer, NL discovery Phase 3 (12+ mo): Action bridge, material-level agents, fleet-scale benchmarking across 100+ plants CI/CD: GitHub Actions · Azure Container Apps · Turbopack (Next.js 16)"
+  - button "Open Next.js Dev Tools" [ref=e15] [cursor=pointer]:
+    - img [ref=e16]
+  - alert [ref=e19]
